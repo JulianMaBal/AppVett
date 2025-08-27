@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "594199562503",
+    "project_id": "vetcitas",
+    "storage_bucket": "vetcitas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594199562503:android:7e112e3b77af9653bf1da2",
+        "android_client_info": {
+          "package_name": "com.example.app_vet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "594199562503-57kmji1flhqpqrq0vp27dfq8b008jm9i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_vet",
+            "certificate_hash": "b60696d37860ce7ccc81dae48ce754295ef27fe1"
+          }
+        },
+        {
+          "client_id": "594199562503-5c267h7sp3encmit24vgua8gpoo6lgte.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7i6YJIpz_cUvyOtFitPgT6mgAl7CJaHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "594199562503-5c267h7sp3encmit24vgua8gpoo6lgte.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
